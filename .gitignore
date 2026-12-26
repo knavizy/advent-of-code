@@ -1,0 +1,18 @@
+# ESB local data: puzzle inputs, puzzle text, answers
+.cache/
+tests/
+
+# Puzzle inputs
+input.txt
+*_input.txt
+*_statement.txt
+
+# Secrets
+.env
+
+# Build output and tools
+target/
+.venv/
+__pycache__/
+.claude/
+.remember/
